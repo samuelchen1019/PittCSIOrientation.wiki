@@ -30,4 +30,7 @@
 
 * 另外大家看看自己advisor都谁，有的advisor像rosta这种据说不让自己学生选cs或者cmu课，所以有这样需求的同学，又是这样advisor，就赶紧入学时候换下advisor，以后自己省事儿。advisor基本你在学校怕是只会见一两次，平时不会和你有啥交集的，只有选一些外系的课，或者博士的课，有的需要他们permission，你才和他们打交道。要换advisor的话，跟想换的老师说声，他带你去填个表就行了。
 
-* cmu的cc最好有基础，对自己编程有自信的，去选挺好的。其实那个课不是很难，但是要经验丰富点，很多都是做etl方面的东西，要是之前做过data engineer方面的，不算特别难做。要是编程不太行就别去了，纯被虐。cmu的课hci方面的比较容易选上，因为cmu自己人不太上，热门的课比较难选，排不上，至于cc这种因为是网课容易选上
+* cmu的cc最好有基础，对自己编程有自信的，去选挺好的。其实那个课不是很难，但是要经验丰富点，很多都是做etl方面的东西，要是之前做过data engineer方面的，不算特别难做。要是编程不太行就别去了，纯被虐。cmu的课hci方面的比较容易选上，因为cmu自己人不太上，热门的课比较难选，排不上，至于cc这种因为是网课容易选上。
+
+* 安利一下 Michael Lewis 这学期的课Human Robot Interaction (INFSCI 2935 Special Topics: Cognitive)，实验室最近有好几个项目缺人  这个课会涉及到开放性的项目，比如multi-robot control, human-robot teaming and reinforcement learning, trust in automation, robot norms/ethics之类的，有兴趣的同学可以考虑一下。——P19ISP李胡傲 （这个真的可以考虑下，一般这种课上完，老师就会给你机会加入他的组做东西。一般你想跟老师做东西，得先让老师认识你，像这种课上的人少，老师更容易认识你。——Comments from 老王）
+
