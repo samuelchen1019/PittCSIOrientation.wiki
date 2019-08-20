@@ -1,3 +1,3 @@
 Welcome to the PittCSIOrientation wiki!
 
-Test update
+前辈语录：https://github.com/samuelchen1019/PittCSIOrientation/wiki/Handbook-for-new-students
